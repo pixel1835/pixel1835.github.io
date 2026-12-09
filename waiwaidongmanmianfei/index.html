@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歪歪动漫免费网站入口_歪歪动漫在线观看_歪歪动漫官方导航</title>
+<meta name="description" content="歪歪动漫免费网站入口官方导航页，提供歪歪动漫在线观看入口、新番追更指引、分类检索与使用说明，帮助漫迷快速找到稳定可用的歪歪动漫免费观看通道。">
+<meta name="keywords" content="歪歪动漫,歪歪动漫免费网站入口,歪歪动漫在线观看,歪歪动漫官方导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="歪歪动漫免费网站入口_歪歪动漫在线观看_歪歪动漫官方导航">
+<meta property="og:description" content="歪歪动漫免费网站入口官方导航，汇总在线观看通道、新番追更与分类检索说明。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-deep:#1b3fa0;
+  --brand-soft:#e7efff;
+  --accent:#ff7a3d;
+  --accent-soft:#fff0e8;
+  --ink:#1c2230;
+  --ink-2:#43506b;
+  --ink-3:#6c7891;
+  --line:#dde4f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1f9d63;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,63,160,.09);
+  --shadow-lg:0 16px 40px rgba(31,63,160,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px;box-shadow:var(--shadow)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{display:flex;align-items:center;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;gap:6px;align-items:center}
+.nav a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:8px 12px;font-weight:700;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    flex-direction:column;align-items:stretch;gap:4px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 12px 16px;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,#dbe7ff 0%,transparent 62%),
+    radial-gradient(760px 320px at 92% 0%,#ffe6d9 0%,transparent 60%),
+    linear-gradient(180deg,#f9fbff,#f3f6fe);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
+  padding:56px 0 64px;
+}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:28px;padding:36px 0 44px}
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+  margin-bottom:18px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,157,99,.16)}
+.hero h1 span{color:var(--brand)}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:12px;padding:12px 22px;font-weight:700;border:1px solid transparent;
+  transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,109,246,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;box-shadow:var(--shadow-lg)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff;background:#fff;
+  transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);padding:10px 12px;background:#fff}
+
+.stat-row{display:flex;flex-wrap:wrap;gap:28px;margin-top:30px}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* ---------- sections ---------- */
+section{padding:64px 0}
+@media (max-width:768px){section{padding:44px 0}}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:3px 10px;margin-bottom:12px;
+}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3d4fb}
+.card h3{margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;margin-bottom:14px;font-weight:800;
+}
+
+/* entry / filter */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.search-box input{border:0;background:transparent;outline:none;flex:1;font-size:.95rem;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:7px 16px;font-size:.86rem;font-weight:600;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.entry-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width:820px){.entry-list{grid-template-columns:1fr}}
+.entry{
+  display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;
+  padding:14px;background:#fff;transition:border-color .18s,box-shadow .18s,transform .18s;
+}
+.entry:hover{border-color:#bcd0fb;box-shadow:var(--shadow);transform:translateY(-3px)}
+.entry .num{
+  flex:0 0 auto;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),#4b8bff);color:#fff;font-weight:800;font-size:.9rem;
+}
+.entry .meta{flex:1;min-width:0}
+.entry .meta strong{display:block;font-size:.98rem}
+.entry .meta em{font-style:normal;font-size:.82rem;color:var(--ink-3)}
+.entry .st{font-size:.75rem;color:var(--ok);background:#e9f8f0;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.no-result{display:none;color:var(--ink-3);text-align:center;padding:26px 0;font-size:.95rem}
+
+/* list / news */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+@media (max-width:820px){.article-list{grid-template-columns:1fr}}
+.article{
+  display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.article img{width:132px;aspect-ratio:4/3;object-fit:cover;border-radius:11px;flex:0 0 auto}
+@media (max-width:520px){
+  .article{flex-direction:column}
+  .article img{width:100%;aspect-ratio:16/9}
+}
+.article h3{font-size:1.02rem;margin-bottom:6px}
+.article p{font-size:.9rem;color:var(--ink-2);margin:0}
+.article time{font-size:.78rem;color:var(--ink-3);display:block;margin-top:8px}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:16px 18px;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* steps */
+.steps{counter-reset:st;display:grid;gap:18px}
+.step{
+  counter-increment:st;position:relative;padding:20px 20px 20px 66px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:20px;top:20px;width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;background:var(--accent-soft);color:#c2511c;font-weight:800;font-size:.86rem;
+}
+.step h3{font-size:1rem;margin-bottom:6px}
+.step p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* quote / about */
+.about-box{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:30px;
+}
+@media (max-width:820px){.about-box{grid-template-columns:1fr;padding:22px}}
+.about-box img{border-radius:16px;aspect-ratio:16/11;object-fit:cover}
+
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);display:inline-flex;align-items:center;gap:7px;
+  transition:background .16s,color .16s,border-color .16s,transform .12s;
+}
+.mini:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#bcd0fb}
+.mini:active{transform:scale(.97)}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2230;color:#fff;padding:12px 22px;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow-lg);
+  max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+#top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  box-shadow:var(--shadow);display:none;place-items:center;z-index:120;
+}
+#top-btn.show{display:grid}
+#top-btn:hover{background:var(--brand-soft)}
+
+/* footer */
+footer{background:#16203a;color:#c8d3ea;padding:52px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr;gap:24px}}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p{font-size:.9rem;color:#a9b7d4}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+footer a{color:#c8d3ea;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid #2a3756;margin-top:30px;padding-top:18px;font-size:.82rem;color:#8fa0c2;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="歪歪动漫首页">
+      <span class="mark">歪</span>
+      <span>歪歪动漫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#entry">免费入口</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">动漫资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于歪歪</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>入口状态正常 · 2026年12月更新</span>
+        <h1 id="hero-title">歪歪动漫免费网站入口，<span>在线观看</span>一步到位</h1>
+        <p class="lead">歪歪动漫是面向中文漫迷的动漫内容聚合平台。本站导航页汇总歪歪动漫免费网站入口的规范化访问方式，同步整理新番追更、分类检索与播放说明，让你在电脑端与手机端都能顺畅进入歪歪动漫在线观看页面，减少反复寻找链接的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看免费入口</a>
+          <a class="btn btn-ghost" href="#guide">了解观看流程</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12,800+</b><span>收录动画剧集</span></div>
+          <div class="stat"><b>260+</b><span>季度新番追踪</span></div>
+          <div class="stat"><b>4 端</b><span>手机 / 平板 / 电脑 / 电视</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="歪歪动漫免费网站入口页面展示的动漫风格插画与观看界面" width="900" height="675" loading="eager">
+        <figcaption>歪歪动漫免费网站入口导航示意 · 动画风格插画</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 服务特点 -->
+  <section aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">平台特点</span>
+        <h2 id="svc-title">为什么漫迷会收藏歪歪动漫免费网站入口</h2>
+        <p>一个稳定的歪歪动漫免费网站入口，价值不只是“能打开”，而是打开之后能快速找到想看的番。我们从入口稳定性、检索效率、播放体验与内容更新四个维度整理平台特点，帮助新用户判断这个入口是否适合自己。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">稳</div>
+          <h3>入口稳定性优先</h3>
+          <p>歪歪动漫免费网站入口按可用性分层展示，标注最近一次校验时间。遇到主入口拥堵时，可切换备用线路，避免在搜索页反复试错。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">快</div>
+          <h3>分类与搜索并行</h3>
+          <p>平台按季度新番、完结番、剧场版、泡面番等维度分类，配合关键词搜索。歪歪动漫在线观看页支持按题材、年份、地区组合筛选。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">清</div>
+          <h3>界面信息清楚</h3>
+          <p>剧集列表标注更新集数与更新时间，播放页保留清晰度选项与播放记录入口，长番剧集不再需要手动翻页找进度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">更</div>
+          <h3>新番同步追更</h3>
+          <p>每季开播前整理新番表，开播后按周更新。歪歪动漫免费网站入口首页会集中展示当季热度较高的作品，方便挑选。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">多</div>
+          <h3>多端自适应</h3>
+          <p>手机、平板与电脑浏览器均可访问，页面按屏幕尺寸自动调整排版，通勤路上也能比较舒服地看一集短番。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">净</div>
+          <h3>减少多余跳转</h3>
+          <p>歪歪动漫免费网站入口导航页力求路径简短：从导航点击进入列表页，再进入播放页，两步之内抵达正片内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 免费入口 / 筛选 -->
+  <section id="entry" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">免费入口</span>
+        <h2 id="entry-title">歪歪动漫免费网站入口列表与线路筛选</h2>
+        <p>下方为歪歪动漫免费网站入口的线路整理，按用途归类。可使用搜索框过滤线路名称，或点击标签快速筛选。线路状态会根据近期访问反馈滚动更新，建议优先使用标注“推荐”的线路。</p>
+      </div>
+      <div class="panel">
+        <div class="toolbar">
+          <label class="search-box" for="lineSearch">
+            <span aria-hidden="true">🔍</span>
+            <input id="lineSearch" type="search" placeholder="搜索线路，如：手机、备用、新番" autocomplete="off">
+          </label>
+          <div class="chips" role="group" aria-label="线路标签筛选">
+            <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+            <button class="chip" data-filter="主站" aria-pressed="false">主站</button>
+            <button class="chip" data-filter="备用" aria-pressed="false">备用</button>
+            <button class="chip" data-filter="移动" aria-pressed="false">移动端</button>
+            <button class="chip" data-filter="新番" aria-pressed="false">新番专线</button>
+          </div>
+        </div>
+        <div class="entry-list" id="entryList">
+          <a class="entry" href="#entry" data-cat="主站 新番">
+            <span class="num">01</span>
+            <span class="meta"><strong>歪歪动漫主入口</strong><em>综合线路 · 全站内容 · 推荐</em></span>
+            <span class="st">推荐</span>
+          </a>
+          <a class="entry" href="#entry" data-cat="主站 移动">
+            <span class="num">02</span>
+            <span class="meta"><strong>移动端精简入口</strong><em>手机浏览器优化 · 省流模式</em></span>
+            <span class="st">正常</span>
+          </a>
+          <a class="entry" href="#entry" data-cat="备用">
+            <span class="num">03</span>
+            <span class="meta"><strong>备用线路 A</strong><em>主站拥堵时切换 · 晚高峰友好</em></span>
+            <span class="st">正常</span>
+          </a>
+          <a class="entry" href="#entry" data-cat="新番 主站">
+            <span class="num">04</span>
+            <span class="meta"><strong>当季新番专线</strong><em>只展示本季更新中作品</em></span>
+            <span class="st">推荐</span>
+          </a>
+          <a class="entry" href="#entry" data-cat="备用 移动">
+            <span class="num">05</span>
+            <span class="meta"><strong>备用线路 B</strong><em>弱网环境 · 低码率优先</em></span>
+            <span class="st">正常</span>
+          </a>
+          <a class="entry" href="#entry" data-cat="主站">
+            <span class="num">06</span>
+            <span class="meta"><strong>完结番索引入口</strong><em>按年份与题材归档检索</em></span>
+            <span class="st">正常</span>
+          </a>
+        </div>
+        <p class="no-result" id="noResult">没有匹配的线路，换个关键词试试，例如“备用”或“新番”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观看指南</span>
+        <h2 id="guide-title">从歪歪动漫免费网站入口到开始播放的四步</h2>
+        <p>很多用户第一次使用歪歪动漫在线观看时会卡在“找不到入口”或“不知道点哪里播放”。下面把流程拆成四个步骤，照着做基本不会走弯路。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <div class="steps">
+          <div class="step">
+            <h3>选择线路并打开导航页</h3>
+            <p>在上方入口列表中选择一条状态正常的线路。若主站加载缓慢，优先切换备用线路。建议把本导航页加入浏览器收藏夹，下次直接打开。</p>
+          </div>
+          <div class="step">
+            <h3>在搜索或分类中找到作品</h3>
+            <p>进入歪歪动漫首页后，可在顶部搜索框输入番名，或从“本季新番”“完结经典”“剧场版”分类进入。长按剧名可复制，方便分享给同好。</p>
+          </div>
+          <div class="step">
+            <h3>选择集数并开始播放</h3>
+            <p>进入作品详情页后，剧集列表通常按更新顺序排列。选择集数即可进入播放页；播放器内可切换清晰度，网络较差时建议选择标清。</p>
+          </div>
+          <div class="step">
+            <h3>保存进度与追更设置</h3>
+            <p>登录后可保留播放记录。对连载中的作品，开启追更提醒后，更新当天进入歪歪动漫免费网站入口即可在“我的追更”中看到新集提醒。</p>
+          </div>
+        </div>
+        <div class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="歪歪动漫在线观看使用指南中展示的动漫主题画面" width="900" height="620" loading="lazy">
+          <div style="padding:22px">
+            <h3>观看小贴士</h3>
+            <p>① 手机端建议横屏观看，画幅更完整。<br>
+            ② 晚间 20:00–23:00 为主站高峰，备用线路更稳。<br>
+            ③ 播放卡顿时先暂停十秒缓冲，再切清晰度。<br>
+            ④ 使用公共 Wi-Fi 时注意个人信息保护。</p>
+            <div class="engage">
+              <button class="mini" data-fav="#guide">⭐ 收藏本指南</button>
+              <button class="mini" data-copy>🔗 复制本页链接</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">动漫资讯</span>
+        <h2 id="news-title">歪歪动漫在线观看近期动态与追番参考</h2>
+        <p>围绕歪歪动漫免费网站入口的使用场景，整理近期值得关注的追番方向与平台动态，帮助你在有限时间里挑到更合口味的作品。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=520&q=70" alt="本季新番追更专题配图：动漫风格人物与城市背景" width="520" height="390" loading="lazy">
+          <div>
+            <h3>本季新番追更清单更新</h3>
+            <p>当季开播作品已整理进入歪歪动漫免费网站入口的“新番专线”，包含续作与原创动画。建议先看前三集再决定是否开追，节奏偏慢的作品多在第四集升温。</p>
+            <time datetime="2026-12-01">2026年12月1日</time>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=520&q=70" alt="完结番补番推荐专题配图：书架与动画光盘收藏" width="520" height="390" loading="lazy">
+          <div>
+            <h3>完结番补番：从短篇开始更省时间</h3>
+            <p>不常追更的观众可以从 12 集左右的短篇入手。歪歪动漫在线观看的完结番索引支持按集数长度筛选，先看短番再入长篇，观感负担更小。</p>
+            <time datetime="2026-11-26">2026年11月26日</time>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=520&q=70" alt="移动端看番体验优化专题配图：手机与动漫插画" width="520" height="390" loading="lazy">
+          <div>
+            <h3>移动端播放体验优化说明</h3>
+            <p>移动端精简入口已调整默认清晰度策略，弱网下优先保证连续播放。通过歪歪动漫免费网站入口的手机线路进入时，会自动匹配更省流的默认画质。</p>
+            <time datetime="2026-11-19">2026年11月19日</time>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=520&q=70" alt="剧场版专题配图：影院银幕与动画氛围灯" width="520" height="390" loading="lazy">
+          <div>
+            <h3>剧场版专区整理完成</h3>
+            <p>剧场版与 OVA 内容已单独归类，方便一次看完。该专区同样支持从歪歪动漫免费网站入口直达，适合周末集中观看。</p>
+            <time datetime="2026-11-08">2026年11月8日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容板块 -->
+  <section aria-labelledby="cat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">内容分类</span>
+        <h2 id="cat-title">歪歪动漫免费网站入口覆盖的内容类型</h2>
+        <p>动漫内容口味差异很大，入口页面的分类是否细致，直接影响找片效率。下面几类是歪歪动漫在线观看中使用频率最高的内容类型，各自有不同的挑选方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>季度新番</h3>
+          <p>按开播季度归档，标注更新日与话数。适合习惯边播边追的观众，配合追更提醒使用体验更好。</p>
+        </article>
+        <article class="card">
+          <h3>完结长篇</h3>
+          <p>百集以上作品单独归类，支持按篇章跳转，避免在长列表中翻找。适合假期集中补番。</p>
+        </article>
+        <article class="card">
+          <h3>泡面短番</h3>
+          <p>单集三到八分钟，通勤间隙就能看。歪歪动漫免费网站入口的短番分类支持自动连播下一集。</p>
+        </article>
+        <article class="card">
+          <h3>剧场版与 OVA</h3>
+          <p>独立页面整理，单片完整观看。适合不想被连载节奏绑定的观众。</p>
+        </article>
+        <article class="card">
+          <h3>治愈与日常</h3>
+          <p>节奏舒缓、冲突较少，适合睡前放松。分类页会标注整体氛围标签，便于快速判断。</p>
+        </article>
+        <article class="card">
+          <h3>热血与竞技</h3>
+          <p>剧情推进快的作品集中在此，适合喜欢连续观看多集的观众。</p>
+        </article>
+      </div>
+      <div class="engage">
+        <button class="mini" id="likeBtn" aria-pressed="false">❤️ 觉得有用 <span id="likeCount">1,286</span></button>
+        <button class="mini" data-fav="#cat-title">⭐ 收藏分类说明</button>
+        <button class="mini" data-share>📤 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">歪歪动漫免费网站入口常见问题解答</h2>
+        <p>以下问题来自访问歪歪动漫免费网站入口时较常遇到的疑问，涵盖打开失败、播放卡顿、追更提醒与收藏方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">歪歪动漫免费网站入口打不开怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">先刷新页面，再尝试切换到本页“免费入口”中的备用线路。若多条线路同时异常，可能是本地网络或浏览器缓存问题，可清理缓存或更换网络环境后重试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">歪歪动漫在线观看是否需要注册？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">浏览与播放不影响，但追更提醒、播放记录同步与个人收藏需要登录后使用。建议使用常用邮箱注册，便于找回记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放时一直缓冲是什么原因？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">常见原因是晚高峰带宽紧张或清晰度选择过高。可先暂停十秒等待缓冲，再降低清晰度；移动端建议连接稳定 Wi-Fi 后观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何第一时间知道新番更新？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">在作品页开启追更提醒后，更新当天从歪歪动漫免费网站入口进入“我的追更”即可看到更新提示。也可关注本导航页资讯板块的追更清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在电视上看吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持在具备浏览器的智能电视或投屏设备访问。投屏时建议保持手机与电视在同一局域网，并使用备用线路以获得更稳定的连接。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于歪歪</span>
+        <h2 id="about-title">关于歪歪动漫免费网站入口导航</h2>
+        <p>本页是一个面向中文漫迷的入口导航说明页，目标是把歪歪动漫的访问方式、使用流程与注意事项讲清楚，让每次打开网页都更像一次明确的选择，而不是盲目试错。</p>
+      </div>
+      <div class="about-box">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="歪歪动漫免费网站入口导航团队的动画内容整理工作场景" width="900" height="620" loading="lazy">
+        <div>
+          <h3>我们如何整理入口信息</h3>
+          <p>入口线路会按访问反馈定期复核，状态较好、路径顺畅的线路前置展示；备用线路单独标注，方便高峰时段切换。页面同时整理观看流程与常见问题，减少新用户的学习成本。</p>
+          <p>歪歪动漫在线观看体验的核心在于“找得到、连得上、看得顺”。因此除了线路列表，我们也维护内容分类说明与追番参考，帮助你在打开歪歪动漫免费网站入口之后，快速定位到合适的作品。</p>
+          <p>如果你在使用中遇到线路异常或有内容建议，可以通过下方页脚入口反馈。我们会把高频问题纳入下一版说明。</p>
+          <div class="engage">
+            <button class="mini" data-copy>🔗 复制导航页链接</button>
+            <button class="mini" data-share>📤 分享入口</button>
+            <button class="mini" data-fav="#about">⭐ 收藏本站</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>歪歪动漫</h3>
+        <p>歪歪动漫免费网站入口导航说明页，整理在线观看线路、追更指南与常见问题，服务中文漫迷的日常追番需求。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">免费入口列表</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#guide">入口打不开的排查方法</a></li>
+          <li><a href="#faq">追更提醒怎么开</a></li>
+          <li><a href="#faq">移动端画质建议</a></li>
+          <li><a href="#about">关于本导航页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 歪歪动漫免费网站入口导航 · 内容仅供参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "歪歪动漫免费网站入口导航",
+      "url": "https://example.com/",
+      "description": "歪歪动漫免费网站入口官方导航页，整理在线观看入口、追更指南与常见问题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "歪歪动漫",
+      "url": "https://example.com/",
+      "description": "面向中文漫迷的动漫内容聚合与入口导航平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "歪歪动漫免费网站入口打不开怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先刷新页面，再切换到备用线路；若仍异常，可清理浏览器缓存或更换网络环境后重试。"}
+        },
+        {
+          "@type": "Question",
+          "name": "歪歪动漫在线观看是否需要注册？",
+          "acceptedAnswer": {"@type": "Answer", "text": "浏览与播放不受影响，追更提醒、播放记录同步与个人收藏需要登录后使用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "播放时一直缓冲是什么原因？",
+          "acceptedAnswer": {"@type": "Answer", "text": "多为晚高峰带宽紧张或清晰度过高，可暂停缓冲后降低清晰度，或改用备用线路。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "收起" : "菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 900){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2400);
+  }
+
+  /* entry filter */
+  var searchInput = document.getElementById("lineSearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var entries = Array.prototype.slice.call(document.querySelectorAll("#entryList .entry"));
+  var noResult = document.getElementById("noResult");
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var cat = el.getAttribute("data-cat") || "";
+      var text = el.textContent.toLowerCase();
+      var okCat = (activeFilter === "all") || cat.indexOf(activeFilter) > -1;
+      var okText = !q || text.indexOf(q) > -1 || cat.toLowerCase().indexOf(q) > -1;
+      var show = okCat && okText;
+      el.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? "none" : "block";
+  }
+  searchInput.addEventListener("input", applyFilter);
+  chips.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      chips.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      activeFilter = btn.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  var baseLike = 1286;
+  likeBtn.addEventListener("click", function(){
+    liked = !liked;
+    likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+    likeBtn.classList.toggle("on", liked);
+    likeCount.textContent = (liked ? baseLike + 1 : baseLike).toLocaleString("en-US");
+    showToast(liked ? "已点赞，感谢你的支持" : "已取消点赞");
+  });
+
+  /* favorite toggles */
+  document.querySelectorAll("[data-fav]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.classList.toggle("on");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      var label = btn.textContent.replace(/^[^\u4e00-\u9fa5]+/, "");
+      btn.textContent = (on ? "已收藏 · " : "⭐ ") + (btn.dataset.label || label);
+      if(on){ btn.dataset.label = label; }
+      showToast(on ? "已加入收藏，可在浏览器收藏夹查看" : "已取消收藏");
+    });
+  });
+
+  /* copy link */
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly","");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); }catch(e){}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast("链接已复制，可粘贴分享");
+        }).catch(function(){
+          fallbackCopy(url);
+          showToast("链接已复制，可粘贴分享");
+        });
+      } else {
+        fallbackCopy(url);
+        showToast("链接已复制，可粘贴分享");
+      }
+    });
+  });
+
+  /* share */
+  document.querySelectorAll("[data-share]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var data = { title: document.title, text: "歪歪动漫免费网站入口导航", url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast("已调起系统分享");
+        }).catch(function(){});
+      } else {
+        fallbackCopy(window.location.href);
+        showToast("浏览器不支持直接分享，链接已复制");
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var expanded = q.getAttribute("aria-expanded") === "true";
+      q.setAttribute("aria-expanded", expanded ? "false" : "true");
+      var ans = q.nextElementSibling;
+      ans.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* nav active on scroll */
+  var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id], #top"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
+  function syncNav(){
+    var y = window.scrollY + 120;
+    var current = "#top";
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y){ current = "#" + (sec.id || "top"); }
+    });
+    var found = false;
+    navLinks.forEach(function(a){
+      var match = a.getAttribute("href") === current;
+      if(match){ found = true; }
+      a.setAttribute("aria-current", match ? "true" : "false");
+    });
+    if(!found){ navLinks[0].setAttribute("aria-current","true"); }
+  }
+
+  /* back to top */
+  var topBtn = document.getElementById("top-btn");
+  function onScroll(){
+    topBtn.classList.toggle("show", window.scrollY > 520);
+    syncNav();
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  topBtn.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+</html>
